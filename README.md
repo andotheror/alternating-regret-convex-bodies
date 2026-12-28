@@ -1,9 +1,9 @@
 # Horizon-Free Alternating Regret on Convex Bodies
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/horizon-free-alternating-regret-on-convex-bodies.html) | [DOI](https://doi.org/10.5281/zenodo.25699104)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/horizon-free-alternating-regret-on-convex-bodies.html) | [DOI](https://doi.org/10.5281/zenodo.25704729)
 
-When can online linear optimization achieve bounded alternating regret independently of the time horizon?
+Can the regret of an online learner stay bounded as the horizon grows when its actions before and after each update both count?
 
-Alternating regret scores each reward at two consecutive actions, one before observing it and one afterward. Over compact convex action sets of dimension d and linear rewards of range one, the worst-case minimax value for T rounds has order min{T, d}. A symmetric potential of adjacent cumulative reward vectors yields a dimension-free constant on the unit Hilbert ball and on each fixed ℓᵖ ball for 1 < p < ∞ against dual unit rewards. We also characterize how discounting the second action interpolates between ordinary and alternating regret, with a matching lower bound driven by negatively correlated rewards.
+For linear rewards of range one on compact convex bodies, the worst minimax alternating regret is of order min(T,d) over T rounds in affine dimension d. On a Hilbert ball with unit gradients, a single explicit update gives a constant bound independent of dimension. A potential involving two successive cumulative rewards also gives an O(√n) bound on n-dimensional density matrices. Reducing the weight of the updated action yields a sharp interpolation between alternating and ordinary regret.
 
-Keywords: alternating regret, online linear optimization, convex bodies, regret minimization, Hilbert space
+Keywords: online learning, alternating regret, linear optimization, convex bodies, density matrices
